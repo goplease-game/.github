@@ -26,6 +26,24 @@ The game loop runs in rounds. Each round consists of a **Play Phase** followed b
 
 ---
 
+# Corpses
+
+When a unit dies, its corpse stays on the board with **3 HP** and keeps occupying its cell, so it blocks movement and deployment like any other unit.
+
+A corpse loses 1 HP at the start of every round. When its HP reaches 0, it is removed from the board.
+
+Corpses can be attacked by either player, whether they are friendly or enemy:
+- Basic attacks, single-target damaging abilities and area abilities all hit corpses.
+- **Any hit takes exactly 1 HP**, no matter how much damage it deals. A corpse withstands 3 hits or 3 rounds, in any combination.
+- Abilities that move units also work on corpses: a corpse can be pushed (Power Push) or swapped with (Translocation).
+
+A corpse is not a unit anymore:
+- It has no shield and cannot receive statuses, healing or other effects.
+- Hitting a corpse does not trigger passive abilities (Cover Fire, Opportunity, etc.), and destroying one does not count as a kill (Eliminate grants no AP).
+- A provoked unit must still direct its damage at the provoking unit, not at a corpse.
+
+---
+
 # Action Points (AP) and Phantom Action Points (PAP)
 
 Each ability costs 1 AP, and each unit has 1 AP on their turn. Some abilities can grant extra AP.
