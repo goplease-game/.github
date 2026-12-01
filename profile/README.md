@@ -9,11 +9,15 @@ A turn-based, hex-grid tactical PvP game with deterministic gameplay.
 
 For rules and mechanics, see [GAMEPLAY.md](../GAMEPLAY.md)
 
-**Stack**: [Go](http://go.dev), [Ebitengine](https://ebitengine.org/), [EbitenUI](https://github.com/ebitenui/ebitenui)
+### 🏗️ Architecture
+* **[Client](https://github.com/goplease-game/client)**: the game client (desktop and browser)\
+  _Stack_: [Go](https://go.dev), [Ebitengine](https://ebitengine.org/), [EbitenUI](https://github.com/ebitenui/ebitenui)
+* **[Game Server](https://github.com/goplease-game/game-server)**: WebSocket server for matches: matchmaking, game logic and bot\
+  _Stack_: [Go](https://go.dev)
+* **[Content Server](https://github.com/goplease-game/content-server)**: website and API: users, leaderboards, replays and game content\
+  _Stack_: [Go](https://go.dev), [PostgreSQL](https://www.postgresql.org/), [templ](https://templ.guide/), [Tailwind](https://tailwindcss.com/)
 
-**Repositories**:
-* [Server](https://github.com/goplease-game/server): WebSocket server, matchmaking, game logic, bot
-* [Client](https://github.com/goplease-game/client): Ebitengine + EbitenUI
+![Architecture](architecture.drawio.svg)
 
 ### 🚧 Project Status
 The game is actively developed and fully playable, but still in an early stage. Features, balance, and mechanics may change frequently.

@@ -6,8 +6,8 @@
 - [x] Unit card with detailed information
 - [x] Settings and keybindings
 - [x] After battle stats
-- [ ] Leaderboard
-- [ ] Cross-platform releases
+- [x] Leaderboard
+- [x] Cross-platform releases
 - [ ] Custom team builder: create units and assign abilities
 - [ ] Custom game rules
 - [ ] Endless mode
