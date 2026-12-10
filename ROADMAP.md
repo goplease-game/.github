@@ -8,7 +8,7 @@
 - [x] After battle stats
 - [x] Leaderboard
 - [x] Cross-platform releases
-- [ ] Custom team builder: create units and assign abilities
+- [x] Custom team builder: create units and assign abilities
 - [ ] Custom game rules
 - [ ] Endless mode
 - [ ] Replays
