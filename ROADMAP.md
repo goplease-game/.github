@@ -10,7 +10,7 @@
 - [x] Cross-platform releases
 - [x] Custom team builder: create units and assign abilities
 - [ ] Custom game rules
-- [ ] Endless mode
+- [x] Endless mode
 - [ ] Replays
 - [ ] Custom scenarios & campaigns
 - [ ] Save / load
@@ -18,9 +18,9 @@
 - [ ] Achievements
 
 **UX**
-- [ ] Reconnect to an ongoing game
+- [x] Reconnect to an ongoing game
 - [x] Keyboard shortcuts
-- [ ] Auto-end turn
+- [x] Auto-end turn
 - [ ] Error notifications instead of crashes
 - [ ] Unify UI (make it consistent and all in same style)
 
@@ -40,3 +40,4 @@
 - [ ] Make ground textures
 - [ ] Make unit animations
 - [ ] Make abilities effects
+- [ ] Make arena backdrops
